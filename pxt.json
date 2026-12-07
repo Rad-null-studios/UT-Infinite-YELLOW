@@ -1,0 +1,45 @@
+{
+    "name": "UT: INFINITE YELLOW",
+    "description": "A simple endless shooter in the style of Undertale. It has Deltarune big shots as well!\nZ to shoot or charge\n15 second cooldown bomb ability",
+    "dependencies": {
+        "device": "*",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "main.py"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.33",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "yotta": {
+        "config": {
+            "PXT_GC_CHECKS": 1
+        }
+    },
+    "theme": {
+        "layout": "retro",
+        "background-color": "#000000",
+        "button-stroke": "#FF93C4",
+        "text-color": "#FF93C4",
+        "button-fill": "#FFFFFF",
+        "dpad-fill": "#FFF609",
+        "joystick-handle-stroke": "#FBFF00",
+        "button-a-fill": "#FFF609",
+        "button-b-fill": "#FFF609",
+        "console-border": "#FF93C4",
+        "screen-side-border": "#FFFFFF",
+        "screen-top-bottom-border": "#FFFFFF"
+    }
+}
